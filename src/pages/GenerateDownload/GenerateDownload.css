@@ -1,0 +1,83 @@
+/* GenerateDownload.css */
+.generate-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+/* Generation Card */
+.generate-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.generate-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.generate-text {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-generate-large {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: 100%;
+    max-width: 500px;
+}
+
+.btn-generate-large:hover {
+    background-color: #0056b3;
+}
+
+/* Legal Notice Box */
+.legal-notice-box {
+    background-color: #fff9e6; /* Light yellow background */
+    border-left: 4px solid #f5c518; /* Yellow accent border */
+    padding: 20px;
+    border-radius: 4px; /* Rounded corners slightly */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.legal-notice-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #856404; /* Darker yellow/brown text */
+    margin-bottom: 10px;
+}
+
+.legal-notice-text {
+    font-size: 13px;
+    color: #856404;
+    line-height: 1.6;
+}
+
+/* Footer Actions */
+.footer-actions {
+    display: flex;
+    justify-content: flex-start; /* Align back button to left */
+    margin-top: 30px;
+}

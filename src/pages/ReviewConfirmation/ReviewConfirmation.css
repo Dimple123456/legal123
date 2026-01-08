@@ -1,0 +1,271 @@
+/* ReviewConfirmation.css */
+.review-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+/* Top Progress Tracker Icons */
+.progress-icons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    background: white;
+}
+
+.progress-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 11px;
+    color: #333;
+    position: relative;
+    width: 100%;
+}
+
+.progress-icon-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #28a745; /* Success Green */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.progress-icon-circle.active {
+    background-color: #007bff; /* Active Blue */
+}
+
+.progress-icon-circle.pending {
+    background-color: #e0e0e0;
+    color: #999;
+}
+
+/* Page Header */
+.review-header {
+    margin-bottom: 20px;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Expandable Review Sections */
+.review-section {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.section-header {
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    background-color: #fff;
+    border-bottom: 1px solid transparent;
+    transition: background-color 0.2s;
+}
+
+.section-header:hover {
+    background-color: #f9f9f9;
+}
+
+.section-title-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.section-icon {
+    color: #007bff;
+}
+
+.section-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.edit-btn {
+    font-size: 13px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 4px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.expand-icon {
+    font-size: 12px;
+    color: #666;
+    transition: transform 0.3s;
+}
+
+.review-section.expanded .expand-icon {
+    transform: rotate(180deg);
+}
+
+.review-section.expanded .section-header {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.section-content {
+    padding: 20px;
+    display: none;
+}
+
+.review-section.expanded .section-content {
+    display: block;
+}
+
+/* Data Grid for Review Content */
+.data-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+}
+
+.data-item {
+    margin-bottom: 5px;
+}
+
+.data-label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.data-value {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.data-value.missing {
+    color: #dc3545;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* File List Styles */
+.file-list-item {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* Checkbox Confirmation */
+.checkbox-field {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.checkbox-input {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.checkbox-label {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Legal Disclaimer */
+.legal-disclaimer {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.disclaimer-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.disclaimer-text {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Footer Actions */
+.footer-actions {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-back {
+    background: white;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.btn-back:hover {
+    background: #f5f5f5;
+}
+
+.btn-continue {
+    background: #e0e0e0;
+    border: none;
+    color: #999;
+    cursor: not-allowed;
+    margin-left: auto;
+}
+
+.btn-continue.active {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-continue.active:hover {
+    background: #0056b3;
+}

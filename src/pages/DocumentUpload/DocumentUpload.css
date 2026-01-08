@@ -1,0 +1,208 @@
+/* DocumentUpload.css */
+.document-upload-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.details-content {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* Upload Section */
+.upload-section {
+    margin-bottom: 30px;
+}
+
+.upload-label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+    display: block;
+}
+
+.required {
+    color: #dc3545;
+    margin-left: 2px;
+}
+
+.upload-description {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.upload-box {
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    background-color: #fafafa;
+    cursor: pointer;
+    transition: all 0.2s;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.upload-box:hover {
+    background-color: #f0f7ff;
+    border-color: #007bff;
+}
+
+.upload-icon {
+    font-size: 24px;
+    color: #666;
+    margin-bottom: 10px;
+    /* You might want to use an actual SVG or icon font here */
+}
+
+.upload-text {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.upload-limit {
+    font-size: 11px;
+    color: #999;
+}
+
+/* Footer Actions */
+.footer-actions {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-back {
+    background: white;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.btn-back:hover {
+    background: #f5f5f5;
+}
+
+.btn-continue {
+    background: #e0e0e0;
+    border: none;
+    color: #999;
+    cursor: not-allowed;
+    margin-left: auto;
+}
+
+.btn-continue.active {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-continue.active:hover {
+    background: #0056b3;
+}
+
+/* Progress bar */
+.step-indicator {
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    height: 4px;
+    background: #eee;
+    border-radius: 2px;
+    margin-top: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #007bff;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+.step-text {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Selected Files Display */
+.selected-files {
+    margin-top: 15px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    background: white;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.file-item:last-child {
+    margin-bottom: 0;
+}
+
+.file-name {
+    flex: 1;
+    font-size: 13px;
+    color: #333;
+    font-weight: 500;
+}
+
+.file-size {
+    font-size: 12px;
+    color: #999;
+}
+
+.remove-file-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.remove-file-btn:hover {
+    background: #c82333;
+}
+
